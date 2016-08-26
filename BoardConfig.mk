@@ -122,3 +122,6 @@ USE_OPENGL_RENDERER := true
 #add selinux specific folders
 BOARD_SEPOLICY_DIRS := \
     device/qcom/msm8960/sepolicy
+
+# earlyaudio feature
+TARGET_USES_EARLY_AUDIO := false
